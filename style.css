@@ -1,0 +1,26 @@
+body {
+  font-family: Tahoma, "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+}
+
+.card-header {
+  border-bottom: 1px solid #e9ecef;
+  padding: 14px 18px;
+}
+
+.student-row {
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.mercy-box {
+  background-color: #fffdf5;
+  border: 1px solid #ffe69c;
+}
